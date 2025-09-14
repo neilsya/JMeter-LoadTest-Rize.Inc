@@ -1,0 +1,50 @@
+{
+  "Create Employee" : {
+    "transaction" : "Create Employee",
+    "sampleCount" : 50,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 3780.6000000000004,
+    "medianResTime" : 3165.5,
+    "minResTime" : 2168.0,
+    "maxResTime" : 7882.0,
+    "pct1ResTime" : 5823.8,
+    "pct2ResTime" : 6983.749999999994,
+    "pct3ResTime" : 7882.0,
+    "throughput" : 5.778342771293193,
+    "receivedKBytesPerSec" : 5.293052265110366,
+    "sentKBytesPerSec" : 6.652994264994799
+  },
+  "View List Employee" : {
+    "transaction" : "View List Employee",
+    "sampleCount" : 50,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 14786.42,
+    "medianResTime" : 14914.0,
+    "minResTime" : 5465.0,
+    "maxResTime" : 21162.0,
+    "pct1ResTime" : 19437.7,
+    "pct2ResTime" : 20725.199999999997,
+    "pct3ResTime" : 21162.0,
+    "throughput" : 2.3158869847151458,
+    "receivedKBytesPerSec" : 381.9019764647985,
+    "sentKBytesPerSec" : 1.2144837019453452
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 100,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 9283.51,
+    "medianResTime" : 6215.5,
+    "minResTime" : 2168.0,
+    "maxResTime" : 21162.0,
+    "pct1ResTime" : 17620.3,
+    "pct2ResTime" : 19454.349999999995,
+    "pct3ResTime" : 21160.14,
+    "throughput" : 4.132743728561392,
+    "receivedKBytesPerSec" : 342.6484462175063,
+    "sentKBytesPerSec" : 3.462787225689135
+  }
+}

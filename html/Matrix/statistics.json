@@ -1,0 +1,50 @@
+{
+  " View Matrix Responsibility" : {
+    "transaction" : " View Matrix Responsibility",
+    "sampleCount" : 50,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 2883.0600000000004,
+    "medianResTime" : 2843.5,
+    "minResTime" : 1230.0,
+    "maxResTime" : 5650.0,
+    "pct1ResTime" : 4675.799999999999,
+    "pct2ResTime" : 5061.599999999999,
+    "pct3ResTime" : 5650.0,
+    "throughput" : 5.5691690799732685,
+    "receivedKBytesPerSec" : 67.40108633604366,
+    "sentKBytesPerSec" : 3.1816053826019157
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 100,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 1810.2600000000004,
+    "medianResTime" : 1355.0,
+    "minResTime" : 325.0,
+    "maxResTime" : 5650.0,
+    "pct1ResTime" : 4213.1,
+    "pct2ResTime" : 4688.899999999997,
+    "pct3ResTime" : 5645.149999999998,
+    "throughput" : 6.602839220864972,
+    "receivedKBytesPerSec" : 42.97971174480026,
+    "sentKBytesPerSec" : 4.197703449983493
+  },
+  "Assign ARCESI" : {
+    "transaction" : "Assign ARCESI",
+    "sampleCount" : 50,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 737.46,
+    "medianResTime" : 567.0,
+    "minResTime" : 325.0,
+    "maxResTime" : 2594.0,
+    "pct1ResTime" : 1482.9,
+    "pct2ResTime" : 1620.6499999999987,
+    "pct3ResTime" : 2594.0,
+    "throughput" : 5.850690381465013,
+    "receivedKBytesPerSec" : 5.359323806459162,
+    "sentKBytesPerSec" : 4.096625979990639
+  }
+}
